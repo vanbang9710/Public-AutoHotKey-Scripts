@@ -1,5 +1,4 @@
-﻿
-; Allow normal CapsLock functionality to be toggled by Shift+CapsLock:
+﻿; Allow normal CapsLock functionality to be toggled by Shift+CapsLock:
 ^!CapsLock::
     GetKeyState, capsstate, CapsLock, T ;(T indicates a Toggle. capsstate is an arbitrary varible name)
     if capsstate = U
@@ -18,6 +17,8 @@ Capslock & q::PgUp
 Capslock & e::PgDn
 Capslock & `::XButton1
 Capslock & 1::XButton2
+Capslock & 2::Home
+Capslock & 3::End
 
 ; A function to escape characters like & for use in URLs.
 uriEncode(str) {
